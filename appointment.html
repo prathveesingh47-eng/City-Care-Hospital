@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Appointment - City Care Hospital</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>City Care Hospital</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="departments.html">Departments</a>
+            <a href="appointment.html">Appointment</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <section class="page-banner">
+        <h2>Book Your Appointment</h2>
+        <p>Schedule Your Visit With Our Doctors</p>
+    </section>
+
+    <!-- Appointment Form -->
+    <section class="appointment-section">
+
+        <div class="appointment-form">
+
+            <h2>Appointment Form</h2>
+
+            <form action="#" method="get">
+
+                <label>Patient Name</label>
+                <input type="text"
+                       placeholder="Enter your full name"
+                       required>
+
+                <label>Age</label>
+                <input type="number"
+                       placeholder="Enter your age"
+                       min="1"
+                       max="120"
+                       required>
+
+                <label>Gender</label>
+                <select required>
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Phone Number</label>
+                <input type="tel"
+                       placeholder="Enter phone number"
+                       pattern="[0-9]{10}"
+                       required>
+
+                <label>Email Address</label>
+                <input type="email"
+                       placeholder="Enter email address"
+                       required>
+
+                <label>Select Department</label>
+                <select required>
+                    <option value="">Choose Department</option>
+                    <option>Cardiology</option>
+                    <option>Neurology</option>
+                    <option>Orthopedics</option>
+                    <option>Pediatrics</option>
+                    <option>Dermatology</option>
+                    <option>General Medicine</option>
+                </select>
+
+                <label>Select Doctor</label>
+                <select required>
+                    <option value="">Choose Doctor</option>
+                    <option>Dr. Rahul Sharma</option>
+                    <option>Dr. Priya Verma</option>
+                    <option>Dr. Amit Kumar</option>
+                    <option>Dr. Neha Singh</option>
+                    <option>Dr. Arjun Mehta</option>
+                    <option>Dr. Sneha Gupta</option>
+                </select>
+
+                <label>Appointment Date</label>
+                <input type="date" required>
+
+                <label>Appointment Time</label>
+                <input type="time" required>
+
+                <label>Message</label>
+                <textarea rows="4"
+                          placeholder="Write your message here"></textarea>
+
+                <button type="submit">
+                    Book Appointment
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 City Care Hospital. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

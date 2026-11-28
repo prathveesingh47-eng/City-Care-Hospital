@@ -1,0 +1,583 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #087e8b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #dff6f8;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #087e8b;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #087e8b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #065f68;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.about h2,
+.services h2 {
+    color: #087e8b;
+    margin-bottom: 20px;
+}
+
+/* Services Section */
+.services {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    background-color: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.service-box h3 {
+    color: #087e8b;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #087e8b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* About and Department Pages */
+
+.page-banner {
+    background-color: #dff6f8;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-banner h2 {
+    color: #087e8b;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.page-banner p {
+    font-size: 18px;
+}
+
+.about-content {
+    background-color: white;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.about-content h2 {
+    color: #087e8b;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* Doctors Page */
+
+.doctors-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.doctors-section h2 {
+    color: #087e8b;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.doctor-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.doctor-card {
+    background-color: white;
+    width: 300px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+}
+
+.doctor-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.doctor-card h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+.doctor-card p {
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.doctor-card .speciality {
+    color: #087e8b;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+/* Doctor Profile Images */
+
+.doctor-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #dff6f8;
+    margin-bottom: 15px;
+}
+
+.doctor-card {
+    background-color: white;
+    width: 300px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Appointment Page */
+
+.appointment-section {
+    padding: 40px 20px;
+    background-color: #f4f8fb;
+}
+
+.appointment-form {
+    background-color: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.appointment-form h2 {
+    text-align: center;
+    color: #087e8b;
+    margin-bottom: 25px;
+}
+
+.appointment-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.appointment-form input:focus,
+.appointment-form select:focus,
+.appointment-form textarea:focus {
+    outline: none;
+    border-color: #087e8b;
+}
+
+.appointment-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.appointment-form button:hover {
+    background-color: #065f68;
+}
+
+/* Patient Registration Page */
+
+.registration-section {
+    padding: 40px 20px;
+    background-color: #f4f8fb;
+}
+
+.registration-form {
+    background-color: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.registration-form h2 {
+    text-align: center;
+    color: #087e8b;
+    margin-bottom: 10px;
+}
+
+.registration-intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.registration-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.registration-form input,
+.registration-form select,
+.registration-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.registration-form input:focus,
+.registration-form select:focus,
+.registration-form textarea:focus {
+    outline: none;
+    border-color: #087e8b;
+}
+
+.registration-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.registration-form button:hover {
+    background-color: #065f68;
+}
+
+/* Patient Registration Page */
+
+.registration-section {
+    padding: 40px 20px;
+    background-color: #f4f8fb;
+}
+
+.registration-form {
+    background-color: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.registration-form h2 {
+    text-align: center;
+    color: #087e8b;
+    margin-bottom: 10px;
+}
+
+.registration-intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.registration-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.registration-form input,
+.registration-form select,
+.registration-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.registration-form input:focus,
+.registration-form select:focus,
+.registration-form textarea:focus {
+    outline: none;
+    border-color: #087e8b;
+}
+
+.registration-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.registration-form button:hover {
+    background-color: #065f68;
+}
+
+/* Contact Page */
+
+.contact-section {
+    padding: 40px 20px;
+    background-color: #f4f8fb;
+}
+
+.contact-section h2 {
+    text-align: center;
+    color: #087e8b;
+    margin-bottom: 10px;
+}
+
+.contact-intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: flex;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.contact-info,
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-info h3,
+.contact-form h3 {
+    color: #087e8b;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #087e8b;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #065f68;
+}
+
+/* Patient Dashboard Page */
+
+.dashboard-section {
+    padding: 40px 20px;
+    background-color: #f4f8fb;
+    min-height: 500px;
+}
+
+.dashboard-section h2 {
+    text-align: center;
+    color: #087e8b;
+    margin-bottom: 10px;
+}
+
+.dashboard-intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.dashboard-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.dashboard-card h3 {
+    color: #087e8b;
+    margin-bottom: 18px;
+}
+
+.dashboard-card p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.dashboard-btn {
+    display: inline-block;
+    background-color: #087e8b;
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.dashboard-btn:hover {
+    background-color: #065f68;
+}
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+}
